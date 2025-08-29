@@ -1,0 +1,23 @@
+[
+  {
+    "id": 1,
+    "name": "Fresh Apples",
+    "price": 120,
+    "image": "https://via.placeholder.com/200x200?text=Apple",
+    "description": "Crisp and sweet red apples."
+  },
+  {
+    "id": 2,
+    "name": "Organic Bananas",
+    "price": 80,
+    "image": "https://via.placeholder.com/200x200?text=Banana",
+    "description": "Naturally ripened organic bananas."
+  },
+  {
+    "id": 3,
+    "name": "Tomatoes",
+    "price": 60,
+    "image": "https://via.placeholder.com/200x200?text=Tomato",
+    "description": "Fresh farm-picked tomatoes."
+  }
+]

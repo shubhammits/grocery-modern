@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <title>GroceEase — Checkout</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://unpkg.com/@phosphor-icons/web"></script>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body class="bg-gray-50 dark:bg-gray-900 text-gray-800 dark:text-gray-100">
+
+  <header class="sticky top-0 bg-white/80 dark:bg-gray-800/80 backdrop-blur-md z-50 shadow">
+    <div class="max-w-7xl mx-auto flex items-center justify-between px-4 py-3">
+      <a href="index.html" class="text-2xl font-bold text-green-600">Groce<span class="text-yellow-500">Ease</span></a>
+    </div>
+  </header>
+
+  <main class="max-w-4xl mx-auto px-4 py-10">
+    <section class="checkout-container bg-white dark:bg-gray-800 rounded-2xl shadow p-6">
+      <h2 class="text-2xl font-bold mb-4">Checkout & Billing</h2>
+
+      <div id="checkout-summary" class="mb-4"></div>
+
+      <form id="checkout-form" class="grid grid-cols-1 gap-4">
+        <input name="name" placeholder="Full name" required class="p-3 rounded-md border"/>
+        <input name="email" type="email" placeholder="Email" required class="p-3 rounded-md border"/>
+        <input name="phone" type="tel" placeholder="Phone number" required class="p-3 rounded-md border"/>
+        <textarea name="address" placeholder="Delivery address" required class="p-3 rounded-md border"></textarea>
+
+        <div class="flex gap-3">
+          <input name="coupon" id="coupon" placeholder="Coupon code (optional)" class="p-3 rounded-md border flex-1"/>
+          <button id="apply-coupon" type="button" class="bg-yellow-400 px-4 rounded-md font-semibold">Apply</button>
+        </div>
+
+        <select name="payment" class="p-3 rounded-md border">
+          <option value="cod">Cash on Delivery</option>
+          <option value="card">Card (Demo)</option>
+        </select>
+
+        <button class="bg-green-600 text-white px-4 py-3 rounded-md font-semibold">Place Order</button>
+      </form>
+
+      <div id="order-result" class="mt-4"></div>
+    </section>
+  </main>
+
+  <footer class="bg-gray-900 text-gray-200 py-6 text-center">
+    <div class="max-w-7xl mx-auto px-4">
+      <p>© 2025 GroceEase</p>
+    </div>
+  </footer>
+
+  <script src="js/app.js"></script>
+</body>
+</html>

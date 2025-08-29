@@ -1,0 +1,8 @@
+/* custom utilities and small overrides */
+
+@layer base {
+  html { scroll-behavior: smooth; }
+}
+
+/* carousel child width equals container width */
+#carousel > div { width: 100%; flex-shrink: 0; }

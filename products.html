@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>All Products - Grocery</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-50">
+  <!-- Header -->
+  <header class="bg-green-600 text-white p-4 flex justify-between items-center">
+    <h1 class="text-xl font-bold">Grocery Store</h1>
+    <nav>
+      <a href="index.html" class="px-3">Home</a>
+      <a href="products.html" class="px-3 font-semibold">Products</a>
+      <a href="cart.html" class="px-3">Cart</a>
+    </nav>
+  </header>
+
+  <!-- Products Grid -->
+  <section class="max-w-6xl mx-auto py-8 px-4">
+    <h2 class="text-2xl font-bold mb-6">All Products</h2>
+    <div id="productGrid" class="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+      <!-- Products will render here -->
+    </div>
+  </section>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
